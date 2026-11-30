@@ -619,7 +619,8 @@ begin
   SetLength(S, 8);
   for I := 8 downto 1 do
   begin
-    S[I] := HexDigits[(Value and $F) + 1];
+    // PChar indexes 0..15 match the HRESULT hex digits (2026-11-30).
+    S[I] := HexDigits[Value and $F];
     Value := Value shr 4;
   end;
   Result := 'HRESULT $' + S;
