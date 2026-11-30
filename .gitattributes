@@ -1,0 +1,2 @@
+# HiAsm 4 needs CRLF inside .sha files downloaded from GitHub.
+*.sha -text whitespace=trailing-space,space-before-tab,cr-at-eol
